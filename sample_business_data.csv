@@ -1,0 +1,26 @@
+Date,Region,Product Category,Sales Amount,Customer Type,Units Sold,Customer ID
+2024-01-15,North America,Electronics,$12,450.00,Enterprise,150,CUST-001
+2024-01-16,Europe,Software,$8,750.50,SMB,25,CUST-002
+2024-01-17,Asia Pacific,Electronics,$15,200.00,Enterprise,200,CUST-003
+2024-01-18,North America,Hardware,$5,680.25,Individual,45,CUST-004
+2024-01-19,Europe,Software,$22,100.00,Enterprise,75,CUST-005
+2024-01-20,Asia Pacific,Hardware,$9,320.75,SMB,85,CUST-006
+2024-01-21,North America,Electronics,$18,900.00,Enterprise,180,CUST-007
+2024-01-22,Europe,Hardware,$7,250.50,Individual,35,CUST-008
+2024-01-23,Asia Pacific,Software,$13,650.00,SMB,40,CUST-009
+2024-01-24,North America,Software,$28,750.25,Enterprise,95,CUST-010
+2024-01-25,Europe,Electronics,$11,480.00,SMB,120,CUST-011
+2024-01-26,Asia Pacific,Hardware,$16,320.75,Enterprise,140,CUST-012
+2024-01-27,North America,Hardware,$6,890.50,Individual,55,CUST-013
+2024-01-28,Europe,Software,$19,200.00,Enterprise,60,CUST-014
+2024-01-29,Asia Pacific,Electronics,$14,750.25,SMB,165,CUST-015
+2024-01-30,North America,Software,$31,100.00,Enterprise,110,CUST-016
+2024-02-01,Europe,Hardware,$8,960.75,SMB,70,CUST-017
+2024-02-02,Asia Pacific,Software,$12,350.50,Individual,30,CUST-018
+2024-02-03,North America,Electronics,$25,680.00,Enterprise,220,CUST-019
+2024-02-04,Europe,Electronics,$9,750.25,SMB,95,CUST-020
+2024-02-05,Asia Pacific,Hardware,$17,890.50,Enterprise,155,CUST-021
+2024-02-06,North America,Software,$21,250.75,Enterprise,85,CUST-022
+2024-02-07,Europe,Hardware,$5,320.00,Individual,40,CUST-023
+2024-02-08,Asia Pacific,Electronics,$13,960.25,SMB,140,CUST-024
+2024-02-09,North America,Hardware,$7,580.50,Individual,60,CUST-025
