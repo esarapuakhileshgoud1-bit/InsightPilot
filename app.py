@@ -365,10 +365,13 @@ def main():
             
             with col2:
                 st.subheader("Data Quality Report")
-                st.metric("Total Rows", cleaning_report["final_rows"])
-                st.metric("Total Columns", cleaning_report["original_columns"])
-                st.metric("Duplicates Removed", cleaning_report["duplicates_removed"])
-                st.metric("Missing Values Filled", cleaning_report["missing_values_filled"])
+                if cleaning_report:
+                    st.metric("Total Rows", cleaning_report["final_rows"])
+                    st.metric("Total Columns", cleaning_report["original_columns"])
+                    st.metric("Duplicates Removed", cleaning_report["duplicates_removed"])
+                    st.metric("Missing Values Filled", cleaning_report["missing_values_filled"])
+                else:
+                    st.error("Could not generate data quality report")
             
             # =================================================================
             # SECTION 2: BUSINESS METRICS
